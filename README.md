@@ -1,4 +1,12 @@
-## Hi there 👋
+# Lantian Zhang
+
+🎓 **Bachelor of Engineering, Computer Science and Technology**  
+Guilin University of Electronic Technology (2021 – 2025)
+
+🎓 **Master of Engineering, Computer Science and Technology (Expected)**  
+East China University of Science and Technology (2025 – 2028)
+
+📧 Email: lantianzhang@mail.ecust.edu.cn
 
 <!--
 **DoorKickers/DoorKickers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
